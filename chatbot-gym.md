@@ -10,13 +10,13 @@ A solução utiliza técnicas de **Prompt Engineering, Conversational Design e a
 
 ## Objetivo
 
-- Qualificar leads automaticamente
+- Qualificar leads automaticamente.
 
 ---
 
 ## Principais Funcionalidades
 
-- Atendimento automatizado;
+- Atendimento automatizado.
 
 ---
 
@@ -28,14 +28,6 @@ A solução utiliza técnicas de **Prompt Engineering, Conversational Design e a
 | Leads Qualificados | 27 |
 | Taxa de Qualificação | 49,09% |
 | Follow-ups Realizados | 92 |
-
-### Evolução em Relação ao Período Anterior
-
-| Indicador | Evolução |
-|---|---:|
-| Leads Qualificados | +4 |
-| Taxa de Qualificação | +16,23% |
-| Follow-ups Realizados | +82 |
 
 ---
 
@@ -49,8 +41,6 @@ A solução utiliza técnicas de **Prompt Engineering, Conversational Design e a
 ## Estrutura do Prompt
 
 O prompt foi desenvolvido para controlar o fluxo comercial do agente, desde a identificação e qualificação do lead até o agendamento e conversão.
-
-O projeto também contempla estratégias de **Prompt Engineering e Conversational Design** aplicadas à automação comercial.
 
 ---
 
