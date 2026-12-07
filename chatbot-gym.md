@@ -8,24 +8,15 @@ A solução utiliza técnicas de **Prompt Engineering, Conversational Design e a
 
 ---
 
-## Objetivos
+## Objetivo
 
-- Qualificar leads automaticamente;
-- Responder dúvidas em tempo real;
-- Identificar intenção de compra;
-- Tratar objeções;
-- Conduzir leads ao agendamento;
-- Reduzir o esforço operacional da equipe comercial.
+- Qualificar leads automaticamente
 
 ---
 
 ## Principais Funcionalidades
 
 - Atendimento automatizado;
-- Qualificação de leads;
-- Tratamento de objeções;
-- Agendamento de visitas;
-- Condução para conversão.
 
 ---
 
@@ -45,30 +36,6 @@ A solução utiliza técnicas de **Prompt Engineering, Conversational Design e a
 | Leads Qualificados | +4 |
 | Taxa de Qualificação | +16,23% |
 | Follow-ups Realizados | +82 |
-
----
-
-## Impacto
-
-Durante o período analisado, o agente atendeu **55 novos leads**, qualificou **27 oportunidades** e realizou **92 follow-ups automaticamente**.
-
-A taxa de qualificação atingiu **49,09%**, representando uma evolução de **16,23% em relação ao período anterior**, além de reduzir o esforço operacional da equipe comercial.
-
----
-
-## Fluxo de Atendimento
-
-```text
-Atendimento
-     ↓
-Identificação da Necessidade
-     ↓
-Qualificação do Lead
-     ↓
-Agendamento Presencial
-     ↓
-Conversão
-```
 
 ---
 
