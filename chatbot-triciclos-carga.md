@@ -2,23 +2,16 @@
 
 ## Sobre o Projeto
 
-Agente de IA desenvolvido para **qualificação de clientes, atendimento comercial e recomendação de produtos** para uma fabricante de triciclos de carga.
+Agente de IA desenvolvido para qualificar clientes, identificar necessidades e recomendar triciclos de carga adequados a cada aplicação.
 
-A solução identifica a necessidade operacional do cliente, recomenda o modelo mais adequado para cada aplicação, responde dúvidas e encaminha oportunidades qualificadas para a equipe comercial.
-
----
-
-## Principais Funcionalidades
+## Funcionalidades
 
 - Atendimento comercial automatizado;
-- Qualificação consultiva de clientes;
-- Identificação da aplicação e necessidade de transporte;
+- Qualificação de leads;
 - Recomendação de produtos;
 - Apresentação de imagens e especificações;
-- Tratamento de dúvidas e objeções;
-- Encaminhamento de leads qualificados para vendas.
-
----
+- Tratamento de dúvidas;
+- Encaminhamento de oportunidades para vendas.
 
 ## Resultados
 
@@ -28,23 +21,11 @@ A solução identifica a necessidade operacional do cliente, recomenda o modelo 
 | Leads Qualificados | 11 |
 | Taxa de Qualificação | 24,44% |
 
-### Evolução em Relação ao Período Anterior
-
-| Indicador | Evolução |
-|---|---:|
-| Novos Leads | +20 |
-| Leads Qualificados | +7 |
-| Taxa de Qualificação | +8,44% |
-
----
-
 ## Impacto
 
-Durante o período analisado, o agente atendeu **45 novos leads** e qualificou **11 oportunidades**, alcançando uma taxa de qualificação de **24,44%**.
+O agente atendeu 45 novos leads e qualificou 11 oportunidades, alcançando uma taxa de qualificação de 24,44%.
 
-Em relação ao período anterior, houve aumento de **7 leads qualificados** e evolução de **8,44% na taxa de qualificação**.
-
----
+Em relação ao período anterior, houve aumento de 7 leads qualificados e crescimento de 8,44% na taxa de qualificação.
 
 ## Fluxo de Atendimento
 
