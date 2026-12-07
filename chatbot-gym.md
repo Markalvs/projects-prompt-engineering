@@ -14,12 +14,6 @@ A solução utiliza técnicas de **Prompt Engineering, Conversational Design e a
 
 ---
 
-## Principais Funcionalidades
-
-- Atendimento automatizado.
-
----
-
 ## Resultados
 
 | Indicador | Resultado |
